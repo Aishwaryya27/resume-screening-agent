@@ -1,0 +1,18 @@
+Aarav Sharma
+Email: aarav.sharma@example.com
+
+Education:
+B.Tech in Computer Science
+
+Skills:
+Python, Machine Learning, Pandas, NumPy, SQL, Git, Scikit-learn
+
+Experience:
+Software Engineering Intern at ABC Technologies.
+Worked on Python automation, data analysis, and machine learning projects.
+
+Projects:
+Customer Churn Prediction using Machine Learning.
+
+Certifications:
+Machine Learning Fundamentals

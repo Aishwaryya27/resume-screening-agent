@@ -1,0 +1,19 @@
+Ananya Iyer
+Email: ananya.iyer@example.com
+
+Education:
+B.Tech in Artificial Intelligence and Machine Learning
+
+Skills:
+Python, Machine Learning, Pandas, NumPy, SQL, Git, PyTorch, NLP
+
+Experience:
+AI Research Intern.
+Worked on deep learning and natural language processing projects.
+
+Projects:
+Text Classification using PyTorch.
+
+Certifications:
+Deep Learning
+Natural Language Processing

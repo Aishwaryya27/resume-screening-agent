@@ -1,0 +1,18 @@
+Rohan Mehta
+Email: rohan.mehta@example.com
+
+Education:
+B.E. in Computer Science
+
+Skills:
+Python, SQL, Git, Pandas, Data Analysis
+
+Experience:
+Data Analyst Intern.
+Performed data cleaning and analysis using Python and SQL.
+
+Projects:
+Sales Data Analysis Dashboard.
+
+Certifications:
+Data Analytics

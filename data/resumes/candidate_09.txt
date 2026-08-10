@@ -1,0 +1,18 @@
+Rahul Verma
+Email: rahul.verma@example.com
+
+Education:
+B.E. in Electronics
+
+Skills:
+C, C++, Python, Git
+
+Experience:
+Embedded Systems Intern.
+Worked on microcontrollers and embedded software.
+
+Projects:
+IoT Monitoring System.
+
+Certifications:
+Embedded Systems

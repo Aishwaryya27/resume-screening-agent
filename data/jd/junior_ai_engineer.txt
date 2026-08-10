@@ -1,0 +1,30 @@
+Junior AI Engineer
+
+We are looking for a Junior AI Engineer to join our team.
+
+Requirements:
+
+- Bachelor's degree in Computer Science, Artificial Intelligence, Machine Learning, or a related field.
+- Strong Python programming skills.
+- Knowledge of Machine Learning concepts and algorithms.
+- Experience with Pandas and NumPy.
+- Knowledge of SQL.
+- Familiarity with Git and version control.
+- Experience building machine learning projects.
+- Good problem-solving and analytical skills.
+
+Preferred Skills:
+
+- Scikit-learn
+- TensorFlow or PyTorch
+- Natural Language Processing
+- Data analysis
+- REST APIs
+
+Responsibilities:
+
+- Develop and test machine learning models.
+- Clean and preprocess datasets.
+- Analyze data and generate insights.
+- Collaborate with software engineering teams.
+- Maintain and improve AI applications.

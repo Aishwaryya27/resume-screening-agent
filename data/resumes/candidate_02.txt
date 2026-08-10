@@ -1,0 +1,18 @@
+Priya Nair
+Email: priya.nair@example.com
+
+Education:
+B.Tech in Artificial Intelligence
+
+Skills:
+Python, Machine Learning, Pandas, NumPy, SQL, Git, TensorFlow, NLP
+
+Experience:
+AI Intern at Tech Solutions.
+Built machine learning models and NLP applications using Python.
+
+Projects:
+Sentiment Analysis using NLP and TensorFlow.
+
+Certifications:
+Deep Learning

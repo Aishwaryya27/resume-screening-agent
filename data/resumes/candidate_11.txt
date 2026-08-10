@@ -1,0 +1,18 @@
+Aditya Kumar
+Email: aditya.kumar@example.com
+
+Education:
+B.Tech in Data Science
+
+Skills:
+Python, SQL, Pandas, NumPy, Data Analysis, Git
+
+Experience:
+Data Science Intern.
+Worked on data preprocessing, visualization, and statistical analysis.
+
+Projects:
+Sales Forecasting using Python.
+
+Certifications:
+Data Science

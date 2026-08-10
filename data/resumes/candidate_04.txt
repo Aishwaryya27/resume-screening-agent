@@ -1,0 +1,18 @@
+Sneha Rao
+Email: sneha.rao@example.com
+
+Education:
+B.Tech in Information Science
+
+Skills:
+Python, Machine Learning, NumPy, Scikit-learn, Git, REST APIs
+
+Experience:
+ML Intern.
+Developed predictive models using Python and Scikit-learn.
+
+Projects:
+House Price Prediction and Customer Segmentation.
+
+Certifications:
+Machine Learning

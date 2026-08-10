@@ -1,0 +1,19 @@
+Neha Reddy
+Email: neha.reddy@example.com
+
+Education:
+B.Tech in Artificial Intelligence
+
+Skills:
+Python, Machine Learning, Pandas, NumPy, SQL, Git, TensorFlow, PyTorch, NLP, Scikit-learn
+
+Experience:
+AI/ML Intern.
+Developed machine learning and NLP models using Python.
+
+Projects:
+Spam Detection using NLP and Deep Learning.
+
+Certifications:
+Artificial Intelligence
+Deep Learning

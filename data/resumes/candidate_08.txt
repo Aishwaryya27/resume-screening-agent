@@ -1,0 +1,19 @@
+Meera Joshi
+Email: meera.joshi@example.com
+
+Education:
+B.Tech in Machine Learning
+
+Skills:
+Python, Machine Learning, NumPy, Scikit-learn, TensorFlow, Pandas, SQL
+
+Experience:
+Machine Learning Intern.
+Built and evaluated machine learning models using Python.
+
+Projects:
+Image Classification and Fraud Detection.
+
+Certifications:
+Machine Learning
+Deep Learning
